@@ -1,6 +1,6 @@
 # Bài tập Ex11: Điều gì ghi vào đâu
 
-- Họ tên: Lê Hữu Nhật Hào
+- Họ tên: Trần Võ Hữu Tài
 - Lớp: HCM-K24-CNTT1
 
 ## 1. Phân loại đủ 14 ghi chép (`docs/team-notes.md`)

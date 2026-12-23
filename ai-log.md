@@ -1,6 +1,6 @@
 # Nhật ký giao việc
 
-- Họ tên: Lê Hữu Nhật Hào
+- Họ tên: Trần Võ Hữu Tài
 - Lớp: HCM-K24-CNTT1
 
 ## 1. Lời giao đã dùng
